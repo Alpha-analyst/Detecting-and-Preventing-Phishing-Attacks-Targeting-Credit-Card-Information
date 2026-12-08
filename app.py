@@ -94,10 +94,5 @@ with gr.Blocks() as demo:
     predict_btn.click(fn=predict_dashboard,
                       inputs=[url_input],
                       outputs=[label_output, pie_output, bar_output])
-demo.launch(share=True)
-
-pip install gradio
-
-
-
-"""# New Section"""
+if __name__ == "__main__":
+    demo.launch(share=True)
