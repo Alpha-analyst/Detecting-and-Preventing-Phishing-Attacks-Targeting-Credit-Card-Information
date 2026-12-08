@@ -4,6 +4,8 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Random%20Forest-F7931E?logo=scikitlearn&logoColor=white)
 ![Gradio](https://img.shields.io/badge/Gradio-web%20app-F97316)
 
+**▶ Try it now, no install:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MrRajput007/Detecting-and-Preventing-Phishing-Attacks-Targeting-Credit-Card-Information/blob/main/finalML.ipynb)
+
 Paste a link and this app tells you whether it looks like a **phishing page built to steal card details**. It shows the prediction probabilities and keeps a running dashboard of everything checked in the session.
 
 ## Features used by the model
@@ -31,7 +33,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-The notebook version is in `finalML.ipynb` and runs as-is in Google Colab.
+The notebook version (`finalML.ipynb`) runs in Google Colab with the button above. Its last cell prints a public link to the live app.
 
 ## Limitations and roadmap
 
@@ -43,5 +45,7 @@ This is a **prototype**. Out of the box the model trains on a small seed set of 
 - [ ] Deploy on Hugging Face Spaces
 
 ## Author
+
+<a href="https://github.com/MrRajput007"><img src="https://raw.githubusercontent.com/MrRajput007/MrRajput007/main/assets/avatar.png" width="60" align="left" style="margin-right:12px;border-radius:50%" alt="Subhadip Pal"></a>
 
 **Subhadip Pal**, MBA (Business Analytics & Finance) · [GitHub](https://github.com/MrRajput007)
