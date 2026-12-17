@@ -1,5 +1,7 @@
 # Phishing URL Detector for Credit-Card Scams
 
+> This project is **Episode 1: The link that wanted your card** of [Alpha Analyst](https://alpha-analyst.github.io/#ep-phishing-detector), my portfolio told as a manga.
+
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Random%20Forest-F7931E?logo=scikitlearn&logoColor=white)
 ![Gradio](https://img.shields.io/badge/Gradio-web%20app-F97316)
